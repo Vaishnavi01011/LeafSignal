@@ -1,0 +1,45 @@
+{
+  "source": "Student-provided Colab console output, 12 December 2026",
+  "original_validation": {
+    "accuracy": 0.08801955990220049,
+    "macro_f1": 0.07153674549256214
+  },
+  "original_test": {
+    "accuracy": 0.13953488372093023,
+    "macro_f1": 0.13160023038730576
+  },
+  "two_epoch_test": {
+    "accuracy": 0.3674418604651163,
+    "macro_f1": 0.34907496081489886
+  },
+  "selected_epoch": 9,
+  "field_v2_validation": {
+    "accuracy": 0.41075794621026895,
+    "macro_f1": 0.39391396554456526
+  },
+  "field_v2_test": {
+    "accuracy": 0.4325581395348837,
+    "macro_f1": 0.4317815914083662
+  },
+  "plantdoc_train": 1633,
+  "plantdoc_validation": 409,
+  "plantdoc_test": 215,
+  "plantvillage_replay": 0,
+  "repeat_diagnostic_predictions": [
+    {
+      "input": "Bell pepper",
+      "prediction": "Potato___Late_blight",
+      "confidence_percent": 34.27
+    },
+    {
+      "input": "Strawberry",
+      "prediction": "Squash___Powdery_mildew",
+      "confidence_percent": 57.33
+    },
+    {
+      "input": "Potato",
+      "prediction": "Blueberry___healthy",
+      "confidence_percent": 66.45
+    }
+  ]
+}

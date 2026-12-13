@@ -1,0 +1,4 @@
+image,prediction,probability,confidence_percent,cpu_ms,sha256
+apple.jpg,Potato___Late_blight,0.566002,56.6,84.989,ca235f717418c833f21736075a7adbb2728719ecb9eab0e79364925ed7c62c5c
+squash.jpg,Raspberry___healthy,0.321874,32.19,201.683,cf9cb11c0adf28ea7aff4be99c15c84c7e83a48a87968d2d8a43e8441305e8c3
+tomato.jpg,Tomato___Bacterial_spot,0.4345,43.45,111.895,d179faf94c416bbddab89431e7ccfc169bc87afa5615667187f8015f62b39fd0

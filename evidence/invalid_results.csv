@@ -1,0 +1,2 @@
+test,status,message,pass
+text file,400,"Unsupported file type. Choose a JPG, JPEG or PNG image.",True

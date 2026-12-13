@@ -1,0 +1,10 @@
+{
+  "image": "parity_1.jpg",
+  "device": "CPU",
+  "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "system": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "pytorch": "2.15.0+cpu",
+  "measurement": "single prediction after warm-up; includes preprocessing, model forward and softmax; excludes upload/decoding and startup",
+  "cpu_ms": 149.4410000013886
+}

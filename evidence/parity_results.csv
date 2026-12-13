@@ -1,0 +1,4 @@
+image,notebook_prediction,app_prediction,notebook_probability,app_probability,max_abs_difference_38,all_38_match_2dp,all_38_match_3dp,identical_image_sha256,pass,cpu_ms
+parity_1.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.984,0.984,2.3841858e-07,True,True,True,True,82.311
+parity_2.jpg,Grape___Black_rot,Grape___Black_rot,0.966,0.966,5.7742e-08,True,True,True,True,123.929
+parity_3.jpg,Potato___Early_blight,Potato___Early_blight,0.944,0.944,2.30968e-07,True,True,True,True,150.885
